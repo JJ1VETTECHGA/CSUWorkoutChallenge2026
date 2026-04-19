@@ -1,0 +1,86 @@
+<html>
+<head>
+<title>FitnessMenu.java</title>
+<meta http-equiv="Content-Type" content="text/html; charset=utf-8">
+<style type="text/css">
+.s0 { color: #6a9955;}
+.s1 { color: #569cd5;}
+.s2 { color: #d4d4d4;}
+.s3 { color: #499cd5;}
+.s4 { color: #699856;}
+.s5 { color: #cd9069;}
+</style>
+</head>
+<body bgcolor="#1e1e1e">
+<table CELLSPACING=0 CELLPADDING=5 COLS=1 WIDTH="100%" BGCOLOR="#606060" >
+<tr><td><center>
+<font face="Arial, Helvetica" color="#000000">
+FitnessMenu.java</font>
+</center></td></tr></table>
+<pre><span class="s0">/**</span>
+ <span class="s0">* FitnessMenu (Parent Class)</span>
+ <span class="s0">* Holds shared data for ALL workout plans.</span>
+ <span class="s0">* </span><span class="s1">@JJ</span>
+ <span class="s0">* @</span>
+ <span class="s0">*/</span>
+<span class="s3">public class </span><span class="s2">FitnessMenu {</span>
+
+    <span class="s4">// Variables shared by all child classes</span>
+    <span class="s2">String name;</span>
+    <span class="s3">int </span><span class="s2">age;</span>
+    <span class="s3">double </span><span class="s2">weight;</span>
+    <span class="s2">String plan;</span>
+
+    <span class="s0">/**</span>
+     <span class="s0">* Constructor</span>
+     <span class="s0">* Runs when a child class is created using super()</span>
+     <span class="s0">*/</span>
+    <span class="s3">public </span><span class="s2">FitnessMenu(String name, </span><span class="s3">int </span><span class="s2">age, </span><span class="s3">double </span><span class="s2">weight, String plan) {</span>
+        <span class="s3">this</span><span class="s2">.name = name;       </span><span class="s4">// assign name</span>
+        <span class="s3">this</span><span class="s2">.age = age;         </span><span class="s4">// assign age</span>
+        <span class="s3">this</span><span class="s2">.weight = weight;   </span><span class="s4">// assign weight</span>
+        <span class="s3">this</span><span class="s2">.plan = plan;       </span><span class="s4">// assign plan</span>
+    <span class="s2">}</span>
+
+    <span class="s4">// ---- SETTERS (modify values) ----</span>
+    <span class="s3">public void </span><span class="s2">setAge(</span><span class="s3">int </span><span class="s2">age) {</span>
+        <span class="s3">this</span><span class="s2">.age = age;</span>
+    <span class="s2">}</span>
+
+    <span class="s3">public void </span><span class="s2">setWeight(</span><span class="s3">double </span><span class="s2">weight) {</span>
+        <span class="s3">this</span><span class="s2">.weight = weight;</span>
+    <span class="s2">}</span>
+
+    <span class="s3">public void </span><span class="s2">setPlan(String plan) {</span>
+        <span class="s3">this</span><span class="s2">.plan = plan;</span>
+    <span class="s2">}</span>
+
+    <span class="s4">// ---- GETTERS (retrieve values) ----</span>
+    <span class="s3">public </span><span class="s2">String getName() {</span>
+        <span class="s3">return </span><span class="s2">name;</span>
+    <span class="s2">}</span>
+
+    <span class="s3">public int </span><span class="s2">getAge() {</span>
+        <span class="s3">return </span><span class="s2">age;</span>
+    <span class="s2">}</span>
+
+    <span class="s3">public double </span><span class="s2">getWeight() {</span>
+        <span class="s3">return </span><span class="s2">weight;</span>
+    <span class="s2">}</span>
+
+    <span class="s3">public </span><span class="s2">String getPlan() {</span>
+        <span class="s3">return </span><span class="s2">plan;</span>
+    <span class="s2">}</span>
+
+    <span class="s0">/**</span>
+     <span class="s0">* Print method (basic info)</span>
+     <span class="s0">*/</span>
+    <span class="s3">public void </span><span class="s2">print() {</span>
+        <span class="s2">System.out.println(</span><span class="s5">&quot;Name: &quot; </span><span class="s2">+ name);</span>
+        <span class="s2">System.out.println(</span><span class="s5">&quot;Age: &quot; </span><span class="s2">+ age);</span>
+        <span class="s2">System.out.println(</span><span class="s5">&quot;Weight: &quot; </span><span class="s2">+ weight);</span>
+        <span class="s2">System.out.println(</span><span class="s5">&quot;Plan: &quot; </span><span class="s2">+ plan);</span>
+    <span class="s2">}</span>
+<span class="s2">}</span></pre>
+</body>
+</html>
